@@ -71,6 +71,13 @@ DOMAIN-SUFFIX,bocsh.com
 DOMAIN-SUFFIX,srcb.com.cn
 DOMAIN-SUFFIX,gdb.com.cn
 
+# 平安银行 / 平安口袋银行
+DOMAIN-SUFFIX,pingan.com
+DOMAIN-SUFFIX,pingan.com.cn
+DOMAIN-SUFFIX,bank.pingan.com
+DOMAIN-SUFFIX,m.pingan.com
+DOMAIN-SUFFIX,resources.pingan.com
+
 # 动卡空间 & 中信银行直连规则
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,ecitic.com
@@ -180,6 +187,14 @@ DOMAIN-SUFFIX,myapp.com
 DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,myqcloud.com
 DOMAIN-SUFFIX,tencentcloud.com
+
+# 百度地图 SDK
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,bdstatic.com
+
+# 高德地图 SDK
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
 
 # NAME: 115
 # DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
