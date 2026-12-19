@@ -87,8 +87,6 @@ DOMAIN-SUFFIX,creditcard.ecitic.com
 DOMAIN-SUFFIX,ecitic.com.cn
 DOMAIN-SUFFIX,citicbank.cn
 DOMAIN-SUFFIX,citiccardcdn.citicbank.com
-DOMAIN,main.citiccardcdn.citicbank.com
-DOMAIN,creditcard.ecitic.com
 
 # 支付 / 微信生态
 DOMAIN-SUFFIX,alipay.com
